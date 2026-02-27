@@ -184,7 +184,7 @@ h1 em{font-style:italic;color:var(--rust)}
           <div class="card-answer">Δομή παραγράφου</div>
           <div class="card-body">
             Κάθε παράγραφος αποτελείται από δύο (διμερής) ή τρία μέρη (τριμερής): τη <strong>θεματική περίοδο</strong> (κεντρική ιδέα), τα <strong>σχόλια</strong> (ανάπτυξη-τεκμηρίωση) και την <strong>κατακλείδα</strong> (συμπέρασμα, προαιρετικά).
-            <button class="detail-toggle" onclick="toggleDetail(this)">+ Διδακτικός στόχος</button>
+            <button class="detail-toggle" onclick="toggleDetail(event,this)">+ Διδακτικός στόχος</button>
             <div class="detail-content">Οι μαθητές να αποτυπώνουν το διάγραμμα κάθε παραγράφου και να συντάσσουν δικά τους κείμενα με λογική δόμηση.</div>
             <div class="para-section-header">Ανάλυση παραγράφων κειμένου</div>
             <div class="legend">
@@ -193,10 +193,10 @@ h1 em{font-style:italic;color:var(--rust)}
               <div class="legend-item"><div class="legend-dot dot-ka"></div><span>Κατακλείδα</span></div>
             </div>
             <div class="para-tabs ptabs-domi">
-              <button class="para-tab" onclick="showPara('d1',this)">1η παράγραφος</button>
-              <button class="para-tab" onclick="showPara('d2',this)">2η παράγραφος</button>
-              <button class="para-tab" onclick="showPara('d3',this)">3η παράγραφος</button>
-              <button class="para-tab" onclick="showPara('d4',this)">4η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'d1',this)">1η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'d2',this)">2η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'d3',this)">3η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'d4',this)">4η παράγραφος</button>
             </div>
             <div id="d1" class="para-block">
               <div class="seg seg-tp"><span class="badge b-tp">Θ.Π.</span>Αν κάποιος αμφιβάλλει για τη σημασία της γλώσσας στη ζωή του, αρκεί να σκεφτεί για μια στιγμή πόσο απίστευτα περιορισμένος θα ήταν χωρίς τη γλώσσα.</div>
@@ -227,7 +227,7 @@ h1 em{font-style:italic;color:var(--rust)}
       </div>
     </div>
 
-    <!-- ΚΑΡΤΑ β — ΠΛΑΓΙΟΤΙΤΛΟΣ (πρώην γ) -->
+    <!-- ΚΑΡΤΑ β — ΠΛΑΓΙΟΤΙΤΛΟΣ -->
     <div class="card" onclick="openModal(this)">
       <div class="card-left">
         <div class="card-index">Κάρτα β΄</div>
@@ -240,14 +240,14 @@ h1 em{font-style:italic;color:var(--rust)}
           <div class="card-answer">Πλαγιότιτλος</div>
           <div class="card-body">
             Σύντομη ονοματική φράση (έως 10 λέξεις) που αποδίδει <strong>το συνολικό νόημα</strong> της παραγράφου — λιτά, πυκνά, ελλειπτικά. Δεν επαναλαμβάνει τη θεματική περίοδο, αλλά συμπυκνώνει όλη την παράγραφο.
-            <button class="detail-toggle" onclick="toggleDetail(this)">+ Διδακτικός στόχος</button>
+            <button class="detail-toggle" onclick="toggleDetail(event,this)">+ Διδακτικός στόχος</button>
             <div class="detail-content">Οι μαθητές να αποδίδουν συνοπτικά το βασικό νόημα κάθε παραγράφου, ώστε να παρακολουθούν τη νοηματική διάρθρωση του κειμένου στο σύνολό του.</div>
             <div class="para-section-header">Πλαγιότιτλοι παραγράφων κειμένου</div>
             <div class="para-tabs ptabs-platio">
-              <button class="para-tab" onclick="showPara('pl1',this)">1η παράγραφος</button>
-              <button class="para-tab" onclick="showPara('pl2',this)">2η παράγραφος</button>
-              <button class="para-tab" onclick="showPara('pl3',this)">3η παράγραφος</button>
-              <button class="para-tab" onclick="showPara('pl4',this)">4η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'pl1',this)">1η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'pl2',this)">2η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'pl3',this)">3η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'pl4',this)">4η παράγραφος</button>
             </div>
             <div id="pl1" class="para-block"><div class="seg seg-pt"><span class="badge b-pt">Πλαγιότιτλος 1</span>Αναγκαιότητα της γνώσης της γλώσσας</div></div>
             <div id="pl2" class="para-block"><div class="seg seg-pt"><span class="badge b-pt">Πλαγιότιτλος 2</span>Ορισμός και λειτουργίες της γλώσσας</div></div>
@@ -262,7 +262,7 @@ h1 em{font-style:italic;color:var(--rust)}
       </div>
     </div>
 
-    <!-- ΚΑΡΤΑ γ — ΤΡΟΠΟΙ ΑΝΑΠΤΥΞΗΣ (πρώην β) -->
+    <!-- ΚΑΡΤΑ γ — ΤΡΟΠΟΙ ΑΝΑΠΤΥΞΗΣ -->
     <div class="card" onclick="openModal(this)">
       <div class="card-left">
         <div class="card-index">Κάρτα γ΄</div>
@@ -275,10 +275,9 @@ h1 em{font-style:italic;color:var(--rust)}
           <div class="card-answer">Τρόποι ανάπτυξης</div>
           <div class="card-body">
             Σε αυτή την ενότητα παρουσιάζονται <strong>συνοπτικά</strong> οι κυριότεροι τρόποι ανάπτυξης. Πατήστε σε κάθε τρόπο για σύντομο ορισμό. Η αναλυτική παρουσίαση ακολουθεί σε επόμενες ενότητες.
-            <button class="detail-toggle" onclick="toggleDetail(this)">+ Διδακτικός στόχος</button>
+            <button class="detail-toggle" onclick="toggleDetail(event,this)">+ Διδακτικός στόχος</button>
             <div class="detail-content">Πρώτη, ολιστική γνωριμία με τις μεθόδους ανάπτυξης, ώστε οι μαθητές να μπορούν να τις αναγνωρίζουν στα κείμενα.</div>
 
-            <!-- METHOD TAGS με popovers — ΠΑΝΩ από την ανάλυση παραγράφων -->
             <div class="method-tags-section">
               <div class="para-section-header" style="margin-top:4px;">Τρόποι ανάπτυξης — κλικ για ορισμό</div>
               <div class="method-tags-row">
@@ -301,10 +300,10 @@ h1 em{font-style:italic;color:var(--rust)}
 
             <div class="para-section-header">Τρόπος ανάπτυξης ανά παράγραφο</div>
             <div class="para-tabs ptabs-tropoi">
-              <button class="para-tab" onclick="showPara('t1',this)">1η παράγραφος</button>
-              <button class="para-tab" onclick="showPara('t2',this)">2η παράγραφος</button>
-              <button class="para-tab" onclick="showPara('t3',this)">3η παράγραφος</button>
-              <button class="para-tab" onclick="showPara('t4',this)">4η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'t1',this)">1η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'t2',this)">2η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'t3',this)">3η παράγραφος</button>
+              <button class="para-tab" onclick="showPara(event,'t4',this)">4η παράγραφος</button>
             </div>
             <div id="t1" class="para-block">
               <div class="seg seg-m"><span class="badge b-m">Αιτιολόγηση</span>Ο συντάκτης θέτει τη θέση (αναγκαιότητα γνώσης της γλώσσας) και την αποδεικνύει με επιχειρήματα: οι κοινωνικές σχέσεις εξαρτώνται από τη γλώσσα · η γλώσσα μεταδίδει τη γνώση από γενιά σε γενιά. Κειμενικοί δείκτες: <em>«γιατί»</em>.</div>
@@ -353,14 +352,14 @@ h1 em{font-style:italic;color:var(--rust)}
           <div class="card-answer">Πρόσωπα ιστορίας</div>
           <div class="card-body">
             Διάκριση <strong>βασικών</strong> από <strong>δευτερεύοντα</strong> πρόσωπα · εντοπισμός πληροφοριών για το ήθος, τις σχέσεις και τον ρόλο καθενός στην εξέλιξη της πλοκής.
-            <button class="detail-toggle" onclick="toggleDetail(this)">+ Διδακτικός στόχος</button>
+            <button class="detail-toggle" onclick="toggleDetail(event,this)">+ Διδακτικός στόχος</button>
             <div class="detail-content">Οι μαθητές να διακρίνουν τα πρόσωπα της αφήγησης και να κατανοούν τη λειτουργία τους στη δομή και τη σημασία του κειμένου.</div>
             <div class="para-section-header">Πρόσωπα στο απόσπασμα</div>
             <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--sage);margin:6px 0 5px;">Βασικά πρόσωπα <span style="font-size:9px;color:var(--muted);text-transform:none;letter-spacing:0;font-weight:400;">(τρεις γυναίκες που αγωνίζονται για καταξίωση)</span></div>
             <div class="para-tabs ptabs-prosopa-v">
-              <button class="para-tab" onclick="showPara('pr-chrysa',this)">Κυρία Χρύσα</button>
-              <button class="para-tab" onclick="showPara('pr-eromfili',this)">Κώνα Ερωμφίλη</button>
-              <button class="para-tab" onclick="showPara('pr-sofia',this)">Κώνα Σοφία</button>
+              <button class="para-tab" onclick="showPara(event,'pr-chrysa',this)">Κυρία Χρύσα</button>
+              <button class="para-tab" onclick="showPara(event,'pr-eromfili',this)">Κώνα Ερωμφίλη</button>
+              <button class="para-tab" onclick="showPara(event,'pr-sofia',this)">Κώνα Σοφία</button>
             </div>
             <div id="pr-chrysa" class="para-block">
               <div class="seg seg-sc"><span class="badge b-sc">Κυρία Χρύσα</span>Γεροντοκόρη που αναζητά την κοινωνική καταξίωση που της στέρησε η έλλειψη γάμου μέσα από δύο δρόμους: την οικονομική ανεξαρτησία (σπιτικό σχολείο, «ένα οχταράκι το μήνα») και την αναγνώριση που της εξασφαλίζει η μόρφωσή της. Εκπροσωπεί έτσι την «αριστοκρατία» του μαχαλά — όχι πλούτου, αλλά γνώσης.</div>
@@ -373,9 +372,9 @@ h1 em{font-style:italic;color:var(--rust)}
             </div>
             <div style="font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin:12px 0 5px;">Δευτερεύοντα πρόσωπα</div>
             <div class="para-tabs ptabs-prosopa-d">
-              <button class="para-tab" onclick="showPara('pr-anthippi',this)">Ανθίππη</button>
-              <button class="para-tab" onclick="showPara('pr-amana',this)">Αμανατζής</button>
-              <button class="para-tab" onclick="showPara('pr-kimon',this)">Κίμωνας</button>
+              <button class="para-tab" onclick="showPara(event,'pr-anthippi',this)">Ανθίππη</button>
+              <button class="para-tab" onclick="showPara(event,'pr-amana',this)">Αμανατζής</button>
+              <button class="para-tab" onclick="showPara(event,'pr-kimon',this)">Κίμωνας</button>
             </div>
             <div id="pr-anthippi" class="para-block">
               <div class="seg seg-tp"><span class="badge b-tp">Ανθίππη</span>Κόρη της Σοφίας, «μεγαλοκοπέλα, κοντά τριαντάρα», ανύπαντρη και παθιασμένη («κάθε τόσο ανάβανε τα αίματά της»). Δεν αναπτύσσεται αυτόνομα ως χαρακτήρας — λειτουργεί ως <em>καταλύτης</em> που αναδεικνύει την αγωνία της μητέρας και τον οικονομικό εγκλωβισμό της οικογένειας.</div>
@@ -408,13 +407,13 @@ h1 em{font-style:italic;color:var(--rust)}
           <div class="card-answer">Τόπος &amp; Χρόνος</div>
           <div class="card-body">
             Το <strong>χωροχρονικό πλαίσιο</strong> (ιστορικό, κοινωνικό, πολιτισμικό) καθορίζει τις συμπεριφορές και τις επιλογές των προσώπων. Τα γεγονότα τοποθετούνται στα διάφορα <strong>χρονικά επίπεδα</strong> της αφήγησης.
-            <button class="detail-toggle" onclick="toggleDetail(this)">+ Διδακτικός στόχος</button>
+            <button class="detail-toggle" onclick="toggleDetail(event,this)">+ Διδακτικός στόχος</button>
             <div class="detail-content">Οι μαθητές να κατανοούν πώς ο τόπος και ο χρόνος ερμηνεύουν τις πράξεις των ηρώων και να αναγνωρίζουν τα χρονικά επίπεδα της αφήγησης.</div>
             <div class="para-section-header">Χωροχρονικό πλαίσιο κειμένου</div>
             <div class="para-tabs ptabs-topos">
-              <button class="para-tab" onclick="showPara('tx-topos',this)">Τόπος</button>
-              <button class="para-tab" onclick="showPara('tx-chronos',this)">Χρόνος</button>
-              <button class="para-tab" onclick="showPara('tx-plaisio',this)">Ιστορικό πλαίσιο</button>
+              <button class="para-tab" onclick="showPara(event,'tx-topos',this)">Τόπος</button>
+              <button class="para-tab" onclick="showPara(event,'tx-chronos',this)">Χρόνος</button>
+              <button class="para-tab" onclick="showPara(event,'tx-plaisio',this)">Ιστορικό πλαίσιο</button>
             </div>
             <div id="tx-topos" class="para-block">
               <div class="seg seg-sc"><span class="badge b-sc">Τόπος</span><strong>Σμύρνη</strong> — συγκεκριμένα η λαϊκή συνοικία «Στου Χατζηφράγκου». Ο αφηγηματικός χώρος εστιάζει στο σοκάκι πάνω από το σπίτι του μπαρμπα-Λάμπρου και στις φτωχογειτονιές («το Αλάνι», ο μαχαλάς). Ο τόπος σηματοδοτεί ταξικές διακρίσεις και αγωνίες κοινωνικής ανόδου.</div>
@@ -447,12 +446,12 @@ h1 em{font-style:italic;color:var(--rust)}
           <div class="card-answer">Ειρωνεία (σχήμα λόγου)</div>
           <div class="card-body">
             Σχήμα λόγου ή κατάσταση όπου το <strong>φαινομενικό</strong> (αυτό που λέγεται ή φαίνεται) έρχεται σε πλήρη αντίθεση με το <strong>πραγματικό</strong> (αυτό που εννοείται ή συμβαίνει). Χρησιμοποιείται για να τονίσει μια αλήθεια με δηκτικό, σκωπτικό τρόπο.
-            <button class="detail-toggle" onclick="toggleDetail(this)">+ Διδακτικός στόχος</button>
+            <button class="detail-toggle" onclick="toggleDetail(event,this)">+ Διδακτικός στόχος</button>
             <div class="detail-content">Οι μαθητές να αναγνωρίζουν τα σημεία ειρωνείας στο κείμενο και να κατανοούν από τι δημιουργείται (αντίφαση φαινομενικού–πραγματικού).</div>
             <div class="para-section-header">Πηγές ειρωνείας στο απόσπασμα</div>
             <div class="para-tabs ptabs-ploki">
-              <button class="para-tab" onclick="showPara('eir-simeia',this)">Σημεία ειρωνείας στο κείμενο</button>
-              <button class="para-tab" onclick="showPara('eir-tragiki',this)">Τραγική ειρωνεία</button>
+              <button class="para-tab" onclick="showPara(event,'eir-simeia',this)">Σημεία ειρωνείας στο κείμενο</button>
+              <button class="para-tab" onclick="showPara(event,'eir-tragiki',this)">Τραγική ειρωνεία</button>
             </div>
             <div id="eir-simeia" class="para-block">
               <div class="seg seg-sc"><span class="badge b-sc">①</span><strong>«αριστοκρατία» του μαχαλά</strong> → Η λέξη «αριστοκρατία» αποδίδεται σε φτωχογειτονιά. Αντίφαση μεταξύ μεγαλοπρεπούς χαρακτηρισμού και πραγματικής φτώχειας.</div>
@@ -500,37 +499,35 @@ h1 em{font-style:italic;color:var(--rust)}
 </div>
 
 <script>
-function switchDeck(num,btn){
-  document.querySelectorAll('.deck').forEach(d=>d.classList.remove('visible'));
-  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
-  document.getElementById('deck'+num).classList.add('visible');
+function switchDeck(num, btn) {
+  document.querySelectorAll('.deck').forEach(d => d.classList.remove('visible'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('deck' + num).classList.add('visible');
   btn.classList.add('active');
 }
 
-function toggleDetail(btn){
-  event.stopPropagation();
-  const d=btn.nextElementSibling;
-  const open=d.classList.contains('open');
+function toggleDetail(e, btn) {
+  e.stopPropagation();
+  const d = btn.nextElementSibling;
+  const open = d.classList.contains('open');
   d.classList.toggle('open');
-  btn.textContent=open?'+ Διδακτικός στόχος':'− Διδακτικός στόχος';
+  btn.textContent = open ? '+ Διδακτικός στόχος' : '− Διδακτικός στόχος';
 }
 
 /* ── METHOD TAG POPOVERS ── */
 function toggleMethodTag(e, btn, popId) {
   e.stopPropagation();
   const row = btn.closest('.method-tags-row');
-  const pop = row.querySelector('#'+popId);
+  const pop = row.querySelector('#' + popId);
   if (!pop) return;
   const isOpen = pop.classList.contains('open');
 
-  // close all in this row
-  row.querySelectorAll('.method-popover').forEach(p=>p.classList.remove('open'));
-  row.querySelectorAll('.method-tag').forEach(t=>t.classList.remove('active'));
+  row.querySelectorAll('.method-popover').forEach(p => p.classList.remove('open'));
+  row.querySelectorAll('.method-tag').forEach(t => t.classList.remove('active'));
 
   if (!isOpen) {
     pop.classList.add('open');
     btn.classList.add('active');
-    // smart flip: if too close to right edge, align right
     const rect = btn.getBoundingClientRect();
     if (rect.left + 310 > window.innerWidth - 10) {
       pop.style.left = 'auto'; pop.style.right = '0';
@@ -540,40 +537,41 @@ function toggleMethodTag(e, btn, popId) {
   }
 }
 
-document.addEventListener('click', function(){
-  document.querySelectorAll('.method-popover.open').forEach(p=>p.classList.remove('open'));
-  document.querySelectorAll('.method-tag.active').forEach(t=>t.classList.remove('active'));
+document.addEventListener('click', function () {
+  document.querySelectorAll('.method-popover.open').forEach(p => p.classList.remove('open'));
+  document.querySelectorAll('.method-tag.active').forEach(t => t.classList.remove('active'));
 });
 
 /* ── PARA TABS ── */
-function showPara(id, btn) {
-  event.stopPropagation();
+function showPara(e, id, btn) {
+  e.stopPropagation();
   const tabsContainer = btn.closest('.para-tabs');
   const allTabs = tabsContainer.querySelectorAll('.para-tab');
-
-  // find the container (card-body or modal-body)
   const container = btn.closest('.card-body, .modal-body');
 
-  // hide ALL para-blocks that belong to this tab group
-  // (identified by shared id-prefix: grab ids from all sibling tabs)
+  // Κλείσε όλα τα blocks αυτής της ομάδας tabs
   allTabs.forEach(t => {
     const oc = t.getAttribute('onclick') || '';
-    const m = oc.match(/showPara\('([^']+)'/);
+    // Αντιμετωπίζει και τη νέα υπογραφή showPara(event,'id',this)
+    const m = oc.match(/showPara\([^,]+,\s*'([^']+)'/);
     if (m) {
-      const blk = container ? container.querySelector('#'+m[1]) : document.getElementById(m[1]);
+      const blk = container
+        ? container.querySelector('#' + m[1])
+        : document.getElementById(m[1]);
       if (blk) blk.classList.remove('visible');
     }
   });
-  allTabs.forEach(b=>b.classList.remove('active'));
+  allTabs.forEach(b => { b.classList.remove('active'); b.dataset.wasActive = 'false'; });
 
+  // Toggle: αν ήταν ήδη ανοιχτό, κλείσε
   if (btn.dataset.wasActive === 'true') {
     btn.dataset.wasActive = 'false';
     return;
   }
-  allTabs.forEach(b=>b.dataset.wasActive='false');
 
-  // show the target block
-  const block = container ? container.querySelector('#'+id) : document.getElementById(id);
+  const block = container
+    ? container.querySelector('#' + id)
+    : document.getElementById(id);
   if (block) {
     block.classList.add('visible');
     btn.classList.add('active');
@@ -584,48 +582,62 @@ function showPara(id, btn) {
 /* ── MODAL ── */
 function openModal(cardEl) {
   if (event.target.closest('button, a')) return;
-  const left = cardEl.querySelector('.card-left');
+
+  const left  = cardEl.querySelector('.card-left');
   const right = cardEl.querySelector('.card-right');
-  const isDeck1 = cardEl.closest('.deck-1');
+  const isDeck1 = !!cardEl.closest('.deck-1');
   const box = document.getElementById('modalBox');
-  box.className = 'modal-box '+(isDeck1?'deck-1-modal':'deck-2-modal');
-  document.getElementById('modalIndex').textContent = left.querySelector('.card-index').textContent;
-  document.getElementById('modalQuestion').innerHTML = left.querySelector('.card-question').innerHTML;
-  document.getElementById('modalTopic').textContent = left.querySelector('.card-topic-label').textContent;
-  document.getElementById('modalAnswer').innerHTML = right.querySelector('.card-answer').innerHTML;
+  box.className = 'modal-box ' + (isDeck1 ? 'deck-1-modal' : 'deck-2-modal');
+
+  document.getElementById('modalIndex').textContent    = left.querySelector('.card-index').textContent;
+  document.getElementById('modalQuestion').innerHTML   = left.querySelector('.card-question').innerHTML;
+  document.getElementById('modalTopic').textContent    = left.querySelector('.card-topic-label').textContent;
+  document.getElementById('modalAnswer').innerHTML     = right.querySelector('.card-answer').innerHTML;
 
   const bodyClone = right.querySelector('.card-body').cloneNode(true);
-  // reset states
-  bodyClone.querySelectorAll('.detail-content').forEach(d=>d.classList.remove('open'));
-  bodyClone.querySelectorAll('.detail-toggle').forEach(b=>b.textContent='+ Διδακτικός στόχος');
-  bodyClone.querySelectorAll('.para-block').forEach(b=>b.classList.remove('visible'));
-  bodyClone.querySelectorAll('.para-tab').forEach(b=>{b.classList.remove('active');b.dataset.wasActive='false';});
-  bodyClone.querySelectorAll('.method-popover').forEach(p=>p.classList.remove('open'));
-  bodyClone.querySelectorAll('.method-tag').forEach(t=>t.classList.remove('active'));
 
-  // prefix IDs in clone to avoid conflicts with card DOM IDs
-  bodyClone.querySelectorAll('[id]').forEach(el=>{el.id='m-'+el.id;});
-  // update onclick references in method-tags
-  bodyClone.querySelectorAll('.method-tag[onclick]').forEach(t=>{
+  // Reset visual states
+  bodyClone.querySelectorAll('.detail-content').forEach(d => d.classList.remove('open'));
+  bodyClone.querySelectorAll('.detail-toggle').forEach(b => b.textContent = '+ Διδακτικός στόχος');
+  bodyClone.querySelectorAll('.para-block').forEach(b => b.classList.remove('visible'));
+  bodyClone.querySelectorAll('.para-tab').forEach(b => { b.classList.remove('active'); b.dataset.wasActive = 'false'; });
+  bodyClone.querySelectorAll('.method-popover').forEach(p => p.classList.remove('open'));
+  bodyClone.querySelectorAll('.method-tag').forEach(t => t.classList.remove('active'));
+
+  // ── ΒΑΣΙΚΗ ΔΙΟΡΘΩΣΗ ──
+  // 1) Βάλε prefix "m-" σε όλα τα IDs του clone
+  bodyClone.querySelectorAll('[id]').forEach(el => { el.id = 'm-' + el.id; });
+
+  // 2) Ενημέρωσε τα onclick των para-tab ώστε να αναφέρονται στα νέα IDs
+  bodyClone.querySelectorAll('.para-tab[onclick]').forEach(t => {
     const oc = t.getAttribute('onclick');
-    // replace the popover id argument: e.g. 'mc-aitiolo' -> 'm-mc-aitiolo'
+    // Αντικατάσταση του id μέσα στο showPara(event, 'OLD_ID', this)
+    t.setAttribute('onclick', oc.replace(/showPara\(([^,]+),\s*'([^']+)'/g, "showPara($1,'m-$2'"));
+  });
+
+  // 3) Ενημέρωσε τα onclick των method-tag ώστε να αναφέρονται στα νέα IDs
+  bodyClone.querySelectorAll('.method-tag[onclick]').forEach(t => {
+    const oc = t.getAttribute('onclick');
     t.setAttribute('onclick', oc.replace(/'(mc-[^']+)'/g, "'m-$1'"));
   });
 
-  document.getElementById('modalBody').innerHTML='';
+  document.getElementById('modalBody').innerHTML = '';
   document.getElementById('modalBody').appendChild(bodyClone);
-  document.getElementById('modalTags').innerHTML = right.querySelector('.tags-row')?right.querySelector('.tags-row').innerHTML:'';
-  document.getElementById('modalRef').textContent = right.querySelector('.card-ref')?right.querySelector('.card-ref').textContent:'';
+  document.getElementById('modalTags').innerHTML  = right.querySelector('.tags-row')  ? right.querySelector('.tags-row').innerHTML  : '';
+  document.getElementById('modalRef').textContent = right.querySelector('.card-ref') ? right.querySelector('.card-ref').textContent : '';
+
   document.getElementById('modalOverlay').classList.add('open');
-  document.body.style.overflow='hidden';
+  document.body.style.overflow = 'hidden';
 }
 
-function closeModal(){
+function closeModal() {
   document.getElementById('modalOverlay').classList.remove('open');
-  document.body.style.overflow='';
+  document.body.style.overflow = '';
 }
-function closeModalOnBg(e){if(e.target===document.getElementById('modalOverlay'))closeModal();}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+function closeModalOnBg(e) {
+  if (e.target === document.getElementById('modalOverlay')) closeModal();
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 </script>
 </body>
 </html>
